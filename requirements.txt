@@ -1,0 +1,11 @@
+# Hand Tracking Danger Detection System
+# Requirements File
+
+# Core dependencies
+opencv-python>=4.5.0
+numpy>=1.19.0
+
+# Development dependencies (For testing)
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-mock>=3.10.0

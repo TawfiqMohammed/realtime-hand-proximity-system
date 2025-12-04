@@ -1,0 +1,92 @@
+# ---------------------------
+# Python Cache / Build Files
+# ---------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+*.dylib
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+# ---------------------------
+# Virtual Environments
+# ---------------------------
+venv/
+ENV/
+env/
+.venv/
+.virtualenv/
+.conda/
+env.bak/
+
+# ---------------------------
+# OS / Editor Junk
+# ---------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+.idea/
+.vscode/
+*.iml
+
+# ---------------------------
+# Logs & Runtime Files
+# ---------------------------
+*.log
+logs/
+nohup.out
+
+# ---------------------------
+# CV / App Generated Files
+# ---------------------------
+captures/
+frames/
+output/
+recordings/
+*.avi
+*.mp4
+*.jpeg
+*.jpg
+*.png
+
+# ---------------------------
+# Test Artifacts
+# ---------------------------
+.coverage
+coverage.xml
+htmlcov/
+pytest_cache/
+unittest_results/
+
+# ---------------------------
+# Jupyter / Notebook
+# ---------------------------
+.ipynb_checkpoints/
+*.ipynb
+
+# ---------------------------
+# Config/Secrets (if any)
+# ---------------------------
+*.env
+*.config
+config.json
+
+# ---------------------------
+# Temporary Work Files
+# ---------------------------
+scratch/
+temp/
+tmp/
+*.bak
+*.old
